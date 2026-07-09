@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="72dp"
+    android:layout_height="72dp">
+
+    <View
+        android:id="@+id/overlayOrbGlow"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:background="@drawable/bg_orb_glow" />
+
+    <View
+        android:id="@+id/overlayOrbCore"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bg_overlay_orb" />
+</FrameLayout>

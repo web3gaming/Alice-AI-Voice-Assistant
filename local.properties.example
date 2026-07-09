@@ -1,0 +1,3 @@
+# Put your Gemini API key here
+# Do not push this to GitHub -- it's already in .gitignore
+GEMINI_API_KEY=YOUR_KEY_HERE

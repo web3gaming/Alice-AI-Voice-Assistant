@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0F0F1A</color>
+    <color name="surface">#1A1A2E</color>
+    <color name="surface_light">#242438</color>
+    <color name="accent">#7C4DFF</color>
+    <color name="accent_light">#B388FF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0C0</color>
+    <color name="bubble_alice">#242438</color>
+    <color name="bubble_user">#7C4DFF</color>
+    <color name="orb_glow">#7C4DFF</color>
+    <color name="error">#FF5252</color>
+</resources>

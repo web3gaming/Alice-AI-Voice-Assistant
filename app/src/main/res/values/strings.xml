@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alice</string>
+    <string name="accessibility_service_description">Lets Alice open, close and navigate apps when you ask it to by voice.</string>
+    <string name="hint_message">Type a message or tap the mic…</string>
+    <string name="btn_settings">Settings</string>
+    <string name="settings_title">Settings</string>
+    <string name="label_api_key">Gemini API Key</string>
+    <string name="label_user_name">Your name</string>
+    <string name="label_voice">Voice</string>
+    <string name="label_personality">Personality mode</string>
+    <string name="label_prime_contacts">Prime contacts</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_add_contact">Add contact</string>
+    <string name="personality_warm">Warm companion</string>
+    <string name="personality_professional">Professional</string>
+    <string name="personality_assistant">Assistant</string>
+    <string name="msg_api_key_missing">API key missing — open Settings and add your Gemini key</string>
+</resources>

@@ -1,0 +1,14 @@
+# ProGuard rules for Alice
+-keep class com.alice.assistant.** { *; }
+-keepclassmembers class com.alice.assistant.** { *; }
+-keepattributes *Annotation*
+-keepattributes Signature
+-keepattributes Exceptions
+-keepattributes InnerClasses
+-keepattributes EnclosingMethod
+-dontwarn okhttp3.**
+-dontwarn org.json.**
+-dontwarn kotlinx.coroutines.**
+-keep class kotlinx.coroutines.** { *; }
+-keep class okhttp3.** { *; }
+-keep class org.json.** { *; }
